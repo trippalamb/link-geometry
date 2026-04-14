@@ -22,7 +22,9 @@ You've probably already counted distance before and not even known it. If you've
 
 ### Vocabulary
 
-**unit of measurement** - the thing you're counting when you measure a type of thing like distance, time, or even candy.
+| Term                    | Definition                                                   |
+| ----------------------- | ------------------------------------------------------------ |
+| **unit of measurement** | the thing you're counting when you measure a type of thing like distance, time, or even candy. |
 
 ___
 
@@ -68,13 +70,12 @@ This is actually why standard units like inches and centimeters exist. A long ti
 
 ### Vocabulary
 
-**line** — a straight path that goes on forever in both directions.
-
-**line segment** — the part of a line between two points.
-
-**measurement** — a number and a unit (of measurement) together.
-
-**point** — an exact location with no size.
+| Term             | Definition                                               |
+| ---------------- | -------------------------------------------------------- |
+| **line**         | A straight path that goes on forever in both directions. |
+| **line segment** | The part of a line between two points.                   |
+| **measurement**  | A number and a unit (of measurement) together.           |
+| **point**        | An exact location with no size.                          |
 
 ### Programming Bonus: "Draw Your Own Line Segments"
 
@@ -153,15 +154,181 @@ This is actually one reason why number lines are so useful. A number line is lik
 
 ### Vocabulary
 
-**diagram** — a drawing that represents something, like a shape, an object, or a plan.
+| Term            | Definition                                                   |
+| --------------- | ------------------------------------------------------------ |
+| **diagram**     | A drawing that represents something, like a shape, an object, or a plan. |
+| **label**       | A measurement written on a drawing to show the real size of something. |
+| **scaled**      | When a drawing has been changed in size from the real thing. |
+| **scaled down** | When a drawing has been shrunk smaller than the real thing.  |
+| **scaled up**   | When a drawing has been stretched bigger than the real thing. |
+| **to scale**    | When a drawing is the same size as the real thing.           |
 
-**label** — a measurement written on a drawing to show the real size of something.
+___
 
-**scaled** — when a drawing has been changed in size from the real thing.
+# Section 3: "What Is Addition?"
 
-**scaled down** — when a drawing has been shrunk smaller than the real thing.
+You already know how to measure a line segment. You know how to label it and tell someone else how long it is. But what if you have two line segments and you want to know how long they are together? What if you need to combine them? That's what addition actually is, and you've probably been doing it without thinking about what it looks like.
 
-**scaled up** — when a drawing has been stretched bigger than the real thing.
+## Section 3.1: "Can you combine line segments?"
 
-**to scale** — when a drawing is the same size as the real thing.
+Remember before when we said that a number line counts the distance from zero (Section 0). Let's use that idea.
 
+> **Example 1:** Here is a line segment that is 3 long, sitting on a number line.
+>
+> [a line segment from 0 to 3 on a number line marked 0 through 6]
+>
+> And here is a second line segment that is 2 long.
+>
+> [the same number line, with a second shorter line segment shown separately above it, labeled 2]
+>
+> What happens if we stick the second segment onto the end of the first one? The first segment ends at 3, so the second one starts at 3.
+>
+> [both segments placed end-to-end on the number line: first from 0 to 3, second from 3 to 5, total endpoint at 5 marked]
+>
+> The two segments together reach from 0 all the way to 5.
+
+That's **addition**. When you add $3 + 2$ you are putting a segment of length 3 and a segment of length 2 end-to-end and reading where you end up. That's one way to look at addition; it's just putting lengths together. The **plus sign** ($+$) is a **symbol** that tells you to do addition. When you see $3 + 2$, it means "put these together."
+
+$$
+3 + 2 = 5 \tag{3.1}
+$$
+
+___
+
+## Section 3.2: "Does order matter for addition?"
+
+In Section 3.1 we put the 3 down first and then stuck the 2 onto the end. What if we did it the other way around?
+
+[number line marked 0 through 6, segment of length 2 from 0 to 2, then segment of length 3 from 2 to 5, colors matching 3.1 but swapped in position]
+
+We still end up at 5. So $3 + 2$ and $2 + 3$ both give the same answer. But does that always work, or did we just get lucky with these two numbers?
+
+$$
+2 + 3 = 5 \tag{3.2}
+$$
+
+Think about it this way. Take a line segment that is 5 long and break it into 5 pieces that are each 1 long. Now put them back together in any grouping you want.
+
+> **Example 2:** A segment of length 5, broken into pieces of length 1 and regrouped:
+>
+> [line segment of length 5 broken into 5 equal pieces of length 1, slightly separated]
+>
+> $$
+> 4 + 1 = 5 \tag{3.3}
+> $$
+>
+> [the 5 pieces regrouped as 4 and 1 on the number line]
+>
+> $$
+> 1 + 4 = 5 \tag{3.4}
+> $$
+>
+> [the 5 pieces regrouped as 1 and 4 on the number line]
+
+No matter how we split them up or what order we put them in, the total length is always 5. The line segments don't get longer or shorter just because we rearranged them! This idea has a name: when you can swap the order and still get the same answer, that property is called **commutative**. Addition is commutative.
+
+___
+
+### Vocabulary
+
+| Term | Definition |
+|---|---|
+| **symbol** | A written mark that stands for something. In math, symbols are shorthand for operations, relationships, or values. |
+| **addition** | Putting two or more line segments end-to-end to make a longer one; combining lengths. |
+| **commutative** | When you can swap the order and still get the same answer. Addition is commutative. |
+
+### Symbols
+
+| Symbol | Name | Meaning |
+|---|---|---|
+| $+$ | plus sign | Do addition; put these together. |
+| $=$ | equal sign | The two sides have the same value. |
+
+___
+
+# Section 4: "What Is Subtraction?"
+
+Addition is putting line segments together. What about going the other direction? What if instead of combining two segments you need to cut one apart?
+
+## Section 4.1: "Can you remove part of a line segment?"
+
+> **Example 3:** Here is a line segment that is 5 long.
+>
+> [a line segment from 0 to 5 on a number line marked 0 through 6]
+>
+> What if we cut it at the 3 mark?
+>
+> [same number line, the segment split into two pieces at the 3 mark, different colors or a small gap between them]
+>
+> The piece on the left is 3 long. The piece on the right is 2 long. We started with 5, we cut off 3, and we were left with 2.
+
+That's **subtraction**. When you subtract $5 - 3$ you are starting with a segment of length 5, removing a piece of length 3, and reading what's left. The **minus sign** ($-$) is the symbol that tells you to do subtraction. When you see $5 - 3$, it means "start with 5 and remove 3."
+
+$$
+5 - 3 = 2 \tag{4.1}
+$$
+
+Notice something: in Section 3.1 we put a segment of 3 and a segment of 2 together and got 5. Here we started with 5, removed 3, and got 2 back. Subtraction undoes addition. If you can do one, you already know how to think about the other.
+
+___
+
+## Section 4.2: "Does order matter for subtraction?"
+
+Addition is commutative. What about subtraction? Let's check. From equation $(4.1)$ we know $5 - 3 = 2$. What happens if we swap the order and try $3 - 5$ instead? That would mean starting with a segment of length 3 and trying to remove a piece of length 5.
+
+[a short segment of length 3 on a number line, with a longer segment of length 5 shown above it, clearly too long to fit inside the shorter one]
+
+That doesn't work. The piece you're trying to cut away is longer than the whole segment! So $3 - 5$ is not the same as $5 - 3$.
+
+$$
+5 - 3 \neq 3 - 5 \tag{4.2}
+$$
+
+Subtraction is **not commutative**. Unlike addition, you can't just swap the numbers around and expect the same answer.
+
+But wait. We said $3 - 5$ doesn't work because we run out of line segment before we finish cutting. But what if the number line kept going past zero? What would be on the other side?
+
+___
+
+## Section 4.3: "What happens if you go below zero?"
+
+Up until now our number line has always started at 0 and counted to the right. But there's no rule that says it has to stop at zero. What if it kept going to the left?
+
+[a number line extending in both directions, marked from -5 through 0 through 5, with 0 clearly labeled in the middle]
+
+The numbers to the right of zero are called **positive numbers**. Those are the ones you've been using all along. The numbers to the left of zero are called **negative numbers**: $-1$, $-2$, $-3$, $-4$, $-5$... That symbol in front of them looks familiar! It's the same minus sign from Section 4.1, but here it isn't telling you to subtract anything. Instead it's part of the number's name, telling you it's on the left side of zero.
+
+You can think of positive and negative like directions. Positive means going to the right on the number line. Negative means going to the left. Zero is right in the middle, and it's neither positive nor negative.
+
+[number line from -3 to 3, with an arrow pointing right labeled "positive" and an arrow pointing left labeled "negative", 0 in the center]
+
+Now let's go back to $3 - 5$.
+
+> **Example 4:** Start with a segment of length 3, from 0 to 3 on the number line. Now move 5 to the left.
+>
+> [number line from -5 to 5, segment from 0 to 3 shown, then an arrow moving 5 to the left from 3, passing through 0, landing at -2]
+>
+> We pass through 0 and land at $-2$.
+
+$$
+3 - 5 = -2 \tag{4.3}
+$$
+
+It does have an answer after all! We just needed a number line that goes past zero. Negative numbers are what you get when you subtract a bigger number from a smaller one. They tell you how far past zero you went.
+
+___
+
+### Vocabulary
+
+| Term | Definition |
+|---|---|
+| **subtraction** | Taking part of a line segment away and seeing what's left; finding the difference between two lengths. |
+| **positive number** | A number greater than zero; to the right of zero on the number line. |
+| **negative number** | A number less than zero; to the left of zero on the number line. Written with a minus sign in front, like $-2$. |
+
+### Symbols
+
+| Symbol | Name | Meaning |
+|---|---|---|
+| $-$ | minus sign | Do subtraction; take this away. Also used in front of negative numbers to show they are to the left of zero. |
+| $\neq$ | not equal sign | The two sides do not have the same value. |

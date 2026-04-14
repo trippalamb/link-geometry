@@ -16,6 +16,8 @@ Once he understands he can count distance have him read the next section. Hopefu
 
 There is one vocabulary question so you guys can start practicing learning the definitions of words and repeating them. Have him write the definition by copying it by hand.
 
+___
+
 ## Section 1: "How long is a line?"
 
 #### Reading comprehension: 
@@ -28,6 +30,8 @@ Have him read the section by himself and then ask him some questions about it:
 - When people talk in everyday life what do they usually mean when they say line?
 
 If he doesn't get the questions have him read it again with the questions in mind or read it with him depending on his vibe.
+
+___
 
 ### Section 1.1: "How can we measure distance?"
 
@@ -71,6 +75,8 @@ Draw several line segments on a piece of paper at integer inch lengths (1 inch, 
 
 Then do a role reversal: Have him draw several line segments and have you measure them. For him to know if you got it right he'll have to measure them himself first
 
+___
+
 ### Section 1.2: "Can you measure with toilet paper?"
 
 You can do reading comprehension or the activity first here. Whichever feels better at the time
@@ -107,6 +113,8 @@ Get him to copy the definitions by hand onto his own piece of paper. have him dr
 
 I'll have to get this set up and show you how to run it separately. I don't have a good guide yet.
 
+___
+
 ## Section 2: "How can we tell someone else how long something is?"
 
 read the first section together. make sure he is tracking with the title question and the ones in the paragraph. see if he can answer them at all already.
@@ -117,7 +125,7 @@ read the first section together. make sure he is tracking with the title questio
 
 Ask him to make a labeled diagram of something. For example he has to draw the dining room table, measure it, and then label it. Try to get him to work out the three parts to the diagram on his own without explicitly telling him what they are
 
-
+___
 
 ### Section 2.2: Which One Is Bigger?
 
@@ -149,6 +157,8 @@ Make sure:
 Bonus to make him think:
 
 Draw a line segment with length but label it 0 and ask him if that is a valid label or not. The correct answer is that it isn't, but the important part is for him to think about it and try to work out an answer with a reason
+
+___
 
 ### Section 2.3: Do We Always Need Units?
 
