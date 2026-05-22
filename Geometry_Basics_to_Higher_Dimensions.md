@@ -165,25 +165,27 @@ This is actually one reason why number lines are so useful. A number line is lik
 
 ___
 
-# Section 3: "What Is Addition?"
+## Section 3: "What Is Addition?"
 
 You already know how to measure a line segment. You know how to label it and tell someone else how long it is. But what if you have two line segments and you want to know how long they are together? What if you need to combine them? That's what addition actually is, and you've probably been doing it without thinking about what it looks like.
 
-## Section 3.1: "Can you combine line segments?"
+### Section 3.1: "Can you combine line segments?"
 
 Remember before when we said that a number line counts the distance from zero (Section 0). Let's use that idea.
 
 > **Example 1:** Here is a line segment that is 3 long, sitting on a number line.
 >
-> [a line segment from 0 to 3 on a number line marked 0 through 6]
+> ![Figure_1_3_1_1](.\imgs\Chapter1\Figure_1_3_1_1.png)
 >
 > And here is a second line segment that is 2 long.
 >
-> [the same number line, with a second shorter line segment shown separately above it, labeled 2]
+> ![Figure_1_3_1_2](.\imgs\Chapter1\Figure_1_3_1_2.png)
 >
 > What happens if we stick the second segment onto the end of the first one? The first segment ends at 3, so the second one starts at 3.
 >
-> [both segments placed end-to-end on the number line: first from 0 to 3, second from 3 to 5, total endpoint at 5 marked]
+> ![Figure_1_3_1_3](.\imgs\Chapter1\Figure_1_3_1_3.png)
+>
+> ![Figure_1_3_1_4](.\imgs\Chapter1\Figure_1_3_1_4.png)
 >
 > The two segments together reach from 0 all the way to 5.
 
@@ -195,11 +197,11 @@ $$
 
 ___
 
-## Section 3.2: "Does order matter for addition?"
+### Section 3.2: "Does order matter for addition?"
 
 In Section 3.1 we put the 3 down first and then stuck the 2 onto the end. What if we did it the other way around?
 
-[number line marked 0 through 6, segment of length 2 from 0 to 2, then segment of length 3 from 2 to 5, colors matching 3.1 but swapped in position]
+![Figure_1_3_2_1](.\imgs\Chapter1\Figure_1_3_2_1.png)
 
 We still end up at 5. So $3 + 2$ and $2 + 3$ both give the same answer. But does that always work, or did we just get lucky with these two numbers?
 
@@ -207,27 +209,28 @@ $$
 2 + 3 = 5 \tag{3.2}
 $$
 
-Think about it this way. Take a line segment that is 5 long and break it into 5 pieces that are each 1 long. Now put them back together in any grouping you want.
+![Figure_1_3_2_2](.\imgs\Chapter1\Figure_1_3_2_2.png)
 
-> **Example 2:** A segment of length 5, broken into pieces of length 1 and regrouped:
->
-> [line segment of length 5 broken into 5 equal pieces of length 1, slightly separated]
->
+
+
+Let's think about it another way. What if we take a line segment 5 long and break it into 5 pieces that are each 1 long. Now put them back together in any grouping you want. No matter what you do how long is the combined line segment?
+
+![Figure_1_3_2_3](.\imgs\Chapter1\Figure_1_3_2_3.png)
+
+> **Exercise 1:** Work out all of the following addition problems, and figure out what they all have in common:
 > $$
-> 4 + 1 = 5 \tag{3.3}
+> \begin{align}
+> 1 + 1 + 1 + 1 + 1 = \ ? \\ \\
+> 2 + 2 + 1 = \ ? \\ \\
+> 2 + 3 = \ ? \\ \\
+> 4 + 1 = ? \\ \\
+> 1 + 3 + 1 = \ ? \\ \\
+> 5 + 0 = \ ?
+> \end{align}
 > $$
 >
-> [the 5 pieces regrouped as 4 and 1 on the number line]
->
-> $$
-> 1 + 4 = 5 \tag{3.4}
-> $$
->
-> [the 5 pieces regrouped as 1 and 4 on the number line]
 
 No matter how we split them up or what order we put them in, the total length is always 5. The line segments don't get longer or shorter just because we rearranged them! This idea has a name: when you can swap the order and still get the same answer, that property is called **commutative**. Addition is commutative.
-
-___
 
 ### Vocabulary
 
@@ -252,23 +255,46 @@ Addition is putting line segments together. What about going the other direction
 
 ## Section 4.1: "Can you remove part of a line segment?"
 
-> **Example 3:** Here is a line segment that is 5 long.
->
-> [a line segment from 0 to 5 on a number line marked 0 through 6]
->
-> What if we cut it at the 3 mark?
->
-> [same number line, the segment split into two pieces at the 3 mark, different colors or a small gap between them]
->
-> The piece on the left is 3 long. The piece on the right is 2 long. We started with 5, we cut off 3, and we were left with 2.
+If you wanted to take a line segment that is 7 units long and make it 4 units shorter, how would you do it?
 
-That's **subtraction**. When you subtract $5 - 3$ you are starting with a segment of length 5, removing a piece of length 3, and reading what's left. The **minus sign** ($-$) is the symbol that tells you to do subtraction. When you see $5 - 3$, it means "start with 5 and remove 3."
+![Figure_1_4_1_1](.\imgs\Chapter1\Figure_1_4_1_1.png)
 
+You would need to count back 4 units from the end, and then cut it into two pieces.
+
+![Figure_1_4_1_2](.\imgs\Chapter1\Figure_1_4_1_2.png)
+
+Once you've cut it into two pieces. If you remove the piece that is length 4, what are you left with?
+
+![Figure_1_4_1_3](.\imgs\Chapter1\Figure_1_4_1_3.png)
+
+Is there another way to cut a line segment into two pieces? What if we started at the front instead of the back? How far do we need to count forward from the left do we need to count in order to make a 7 unit long segment 4 units shorter?
+
+![Figure_1_4_1_4](.\imgs\Chapter1\Figure_1_4_1_4.png)
+
+Is the remaining green segment still 3 units long? If you aren't sure count the distance.
+
+![Figure_1_4_1_5](.\imgs\Chapter1\Figure_1_4_1_5.png)
+
+This is **subtraction**. When you subtract 4 from 7:
 $$
-5 - 3 = 2 \tag{4.1}
+\begin{align}
+7 - 4 = 3 \tag{4.1}
+\end{align}
 $$
 
-Notice something: in Section 3.1 we put a segment of 3 and a segment of 2 together and got 5. Here we started with 5, removed 3, and got 2 back. Subtraction undoes addition. If you can do one, you already know how to think about the other.
+
+you can think of it as starting with a segment of length 7, removing a piece of length 4, and counting the size of the segment that is left over. The **minus sign** ($-$) is the symbol that tells you to do subtraction. When you see $7 - 4$, it means "start with 7 and remove 4."
+
+> Notice something: in Section 3.1 we put a segment of 3 and a segment of 2 together and got 5. What if we started with 5 and removed 3? What would we get?. 
+>
+> $$
+> \begin{align}
+> 5 - 3 = ? 
+> \end{align}
+> $$
+> Subtraction undoes addition. In fact subtracting a number is really just adding a negative number. But we will talk more about that in a later section. Addition and subtraction are two ways to look at the same thing.
+
+
 
 ___
 
